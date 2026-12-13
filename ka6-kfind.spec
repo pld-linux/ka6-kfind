@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kfind
 Summary:	kfind
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	4ed556bb8890d8696827f6e975e32726
+# Source0-md5:	9fde7a0f378a13b96de21d78ffb1efbd
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Concurrent-devel
 BuildRequires:	Qt6Core-devel >= %{qtver}
@@ -96,24 +96,24 @@ rm -rf $RPM_BUILD_ROOT
 %{_desktopdir}/org.kde.kfind.desktop
 %{_iconsdir}/hicolor/*x*/apps/*.png
 %{_iconsdir}/hicolor/scalable/apps/kfind.svgz
-%lang(ca) %{_mandir}/ca/man1/kfind.1*
-%lang(de) %{_mandir}/de/man1/kfind.1*
-%lang(es) %{_mandir}/es/man1/kfind.1*
-%lang(fr) %{_mandir}/fr/man1/kfind.1*
-%lang(it) %{_mandir}/it/man1/kfind.1*
-%lang(lt) %{_mandir}/lt/man1/kfind.1*
-%lang(C) %{_mandir}/man1/kfind.1*
-%lang(nb) %{_mandir}/nb/man1/kfind.1*
-%lang(nl) %{_mandir}/nl/man1/kfind.1*
-%lang(pl) %{_mandir}/pl/man1/kfind.1*
-%lang(pt) %{_mandir}/pt/man1/kfind.1*
-%lang(pt_BR) %{_mandir}/pt_BR/man1/kfind.1*
-%lang(ru) %{_mandir}/ru/man1/kfind.1*
-%lang(sr) %{_mandir}/sr/man1/kfind.1*
-%lang(sv) %{_mandir}/sv/man1/kfind.1*
-%lang(tr) %{_mandir}/tr/man1/kfind.1*
-%lang(uk) %{_mandir}/uk/man1/kfind.1*
-%lang(sl) %{_mandir}/sl/man1/kfind.1*
+%{_mandir}/ar/man1/kfind.1*
+%{_mandir}/ca/man1/kfind.1*
+%{_mandir}/de/man1/kfind.1*
+%{_mandir}/es/man1/kfind.1*
+%{_mandir}/fr/man1/kfind.1*
+%{_mandir}/it/man1/kfind.1*
+%{_mandir}/lt/man1/kfind.1*
+%{_mandir}/man1/kfind.1*
+%{_mandir}/nl/man1/kfind.1*
+%{_mandir}/pl/man1/kfind.1*
+%{_mandir}/pt/man1/kfind.1*
+%{_mandir}/pt_BR/man1/kfind.1*
+%{_mandir}/ru/man1/kfind.1*
+%{_mandir}/sr/man1/kfind.1*
+%{_mandir}/sv/man1/kfind.1*
+%{_mandir}/tr/man1/kfind.1*
+%{_mandir}/uk/man1/kfind.1*
+%{_mandir}/sl/man1/kfind.1*
 %{_mandir}/sr@latin/man1/kfind.1*
 %{_datadir}/metainfo/org.kde.kfind.appdata.xml
 %{_datadir}/qlogging-categories6/kfind.categories
